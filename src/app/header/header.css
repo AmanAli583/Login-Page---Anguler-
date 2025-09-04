@@ -1,0 +1,32 @@
+nav{
+    display: flex;
+    
+    justify-content: space-between;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    width: 200px;
+    justify-content: space-between;
+
+}
+ul li a{
+    text-decoration: none;
+}
+.active{
+    background-color: red;
+}
+.logo {
+  width: 180px;
+  height: 100px;              
+  margin-bottom: 15px;
+  /* border: 3px solid #0074D9; */
+  padding: 10px;             
+  border-radius: 8px;         
+  object-fit: contain;       
+ /* background: skyblue;           */
+}
